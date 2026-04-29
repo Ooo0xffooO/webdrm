@@ -63,3 +63,7 @@ encrypted init segment
   -> remove PKCS#7 padding
   -> output standard MP4 init segment
 ```
+
+## Acknowledgements
+
+Based on the original script by [zackmark29](https://github.com/zackmark29). This version reimplements the original WASM-based WebDRM decryption logic in pure Python.
